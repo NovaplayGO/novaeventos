@@ -23,18 +23,14 @@ def parse_event_datetime(time_str):
         pass
     return datetime.max, "En Vivo"
 
-def abbreviate_name(name, max_len=22):
+def abbreviate_name(name, max_len=50):
     if not name or len(name) <= max_len:
         return name
     shortened = (name
         .replace(" Fútbol Club", "")
         .replace(" Club de Fútbol", "")
-        .replace(" de", "")
         .replace(" FC", "")
         .replace(" CF", "")
-        .replace(" United", " Utd")
-        .replace(" Athletic", " Ath")
-        .replace(" Wanderers", " Wand")
         .strip())
 
     if len(shortened) <= max_len:
