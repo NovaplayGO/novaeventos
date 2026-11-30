@@ -1,62 +1,7 @@
 [
   {
-    "name": "Borussia Dortmund vs B",
-    "info": "Bundesliga - 15:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney26",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "NEC vs Twente",
-    "info": "Eredivisie - 16:00",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney27",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Como vs Juventus",
-    "info": "Serie A - 16:45",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney29",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Olympique Lyonnais vs",
-    "info": "Ligue 1 - 16:45",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney30",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Real Sociedad vs Sevil",
-    "info": "LaLiga - 17:00",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney2",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Rosario Central vs Bar",
-    "info": "Liga Profe. - 17:00",
+    "name": "Lecce vs Atalanta",
+    "info": "Serie A - 14:30",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -66,12 +11,34 @@
     "evento": "yes"
   },
   {
-    "name": "Boca Juniors vs Gimnas",
-    "info": "Liga Profe. - 20:30",
+    "name": "Espanyol vs Getafe",
+    "info": "LaLiga - 15:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
     "url": "https://streamxhd1.com/live1.php?stream=disney4",
+    "type": "CLEARKEY",
+    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
+    "evento": "yes"
+  },
+  {
+    "name": "Beşiktaş vs Galatasara",
+    "info": "Super Lig - 15:00",
+    "CH-events": "no",
+    "NSFW": "NO",
+    "status": "true",
+    "url": "https://streamxhd1.com/live1.php?stream=disney2",
+    "type": "CLEARKEY",
+    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
+    "evento": "yes"
+  },
+  {
+    "name": "Cagliari vs AC Milan",
+    "info": "Serie A - 16:45",
+    "CH-events": "no",
+    "NSFW": "NO",
+    "status": "true",
+    "url": "https://streamxhd1.com/live1.php?stream=disney3",
     "type": "CLEARKEY",
     "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
     "evento": "yes"
