@@ -1,7 +1,18 @@
 [
   {
-    "name": "Real Sociedad vs Real",
-    "info": "LaLiga - 15:00",
+    "name": "San Jose Earthquakes v",
+    "info": "MLS - 00:00",
+    "CH-events": "no",
+    "NSFW": "NO",
+    "status": "true",
+    "url": "https://streamxhd1.com/live1.php?stream=appletv3",
+    "type": "CLEARKEY",
+    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
+    "evento": "yes"
+  },
+  {
+    "name": "Tottenham vs Fulham",
+    "info": "Premier - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -11,122 +22,12 @@
     "evento": "yes"
   },
   {
-    "name": "Chelsea vs Crystal Pal",
-    "info": "Premier - 16:30",
+    "name": "Liverpool vs Peñarol |",
+    "info": "Liga Uruguay - 18:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney2",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Hull City vs Nottingha",
-    "info": "Premier - 16:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney3",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Liverpool vs Sunderlan",
-    "info": "Premier - 16:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney4",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Manchester City vs Lee",
-    "info": "Premier - 16:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney5",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Aston Villa vs Everton",
-    "info": "Premier - 17:15",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney6",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Bournemouth vs Brighto",
-    "info": "Premier - 17:15",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney7",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Brentford vs Arsenal",
-    "info": "Premier - 17:15",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney8",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Newcastle United vs Ma",
-    "info": "Premier - 17:15",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney9",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "New England Revolution",
-    "info": "MLS - 21:00",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=appletv1",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Cartaginés vs Alajuele",
-    "info": "Copa Centr. - 22:00",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney11",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "St. Louis City vs Los",
-    "info": "MLS - 22:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=appletv2",
+    "url": "https://stream04.lat/libre/live1.php?stream=disney2",
     "type": "CLEARKEY",
     "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
     "evento": "yes"
