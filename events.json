@@ -1,7 +1,7 @@
 [
   {
-    "name": "Galatasaray vs Rizespo",
-    "info": "Superliga. - 14:00",
+    "name": "Galatasaray vs Rizespor",
+    "info": "Superliga Turquía - 14:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -11,8 +11,8 @@
     "evento": "yes"
   },
   {
-    "name": "Arminia Bielefeld vs D",
-    "info": "2. Bundesl. - 14:30",
+    "name": "Arminia Bielefeld vs Dynamo Dresden",
+    "info": "2. Bundesliga - 14:30",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -22,8 +22,8 @@
     "evento": "yes"
   },
   {
-    "name": "Energie Cottbus vs Osn",
-    "info": "2. Bundesl. - 14:30",
+    "name": "Energie Cottbus vs Osnabrück",
+    "info": "2. Bundesliga - 14:30",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -33,7 +33,7 @@
     "evento": "yes"
   },
   {
-    "name": "Bayern Munich vs Pader",
+    "name": "Bayern Munich vs Paderborn",
     "info": "Bundesliga - 16:30",
     "CH-events": "no",
     "NSFW": "NO",
@@ -77,7 +77,7 @@
     "evento": "yes"
   },
   {
-    "name": "Sheffield United vs We",
+    "name": "Sheffield United vs West Ham",
     "info": "Championship - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
