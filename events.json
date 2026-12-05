@@ -1,66 +1,11 @@
 [
   {
-    "name": "Frosinone vs Inter de Milán",
-    "info": "Serie A - 14:00",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney23",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Dover Athletic vs Leicester City",
-    "info": "FA Cup - 14:15",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney24",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
     "name": "Hannover 96 vs Hertha Berlin",
     "info": "2. Bundesliga - 14:30",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
     "url": "https://streamxhd1.com/live1.php?stream=disney29",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Eintracht Frankfurt vs Werder Bremen",
-    "info": "Bundesliga - 14:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney27",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Villarreal vs Real Sociedad",
-    "info": "LaLiga - 14:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney25",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Nottingham Forest vs Brighton",
-    "info": "Premier League - 14:30",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://streamxhd1.com/live1.php?stream=disney26",
     "type": "CLEARKEY",
     "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
     "evento": "yes"
