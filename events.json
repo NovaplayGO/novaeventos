@@ -22,6 +22,17 @@
     "evento": "yes"
   },
   {
+    "name": "Napoli vs Club Brujas",
+    "info": "UEFA Champions League - 15:00",
+    "CH-events": "no",
+    "NSFW": "NO",
+    "status": "true",
+    "url": "https://stream04.lat/libre/live1.php?stream=disney7",
+    "type": "CLEARKEY",
+    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
+    "evento": "yes"
+  },
+  {
     "name": "Barcelona vs Manchester City",
     "info": "UEFA Champions League - 17:00",
     "CH-events": "no",
