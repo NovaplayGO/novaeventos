@@ -1,7 +1,7 @@
 [
   {
-    "name": "Villarreal vs Sabah",
-    "info": "UEFA Champions League - 12:45",
+    "name": "Real Betis vs Como",
+    "info": "Champions League - 14:45",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -11,8 +11,8 @@
     "evento": "yes"
   },
   {
-    "name": "Viking vs Feyenoord",
-    "info": "UEFA Champions League - 14:45",
+    "name": "Slovan Bratislava vs Shakhtar Donetsk",
+    "info": "Champions League - 14:45",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -22,19 +22,8 @@
     "evento": "yes"
   },
   {
-    "name": "Napoli vs Club Brujas",
-    "info": "UEFA Champions League - 15:00",
-    "CH-events": "no",
-    "NSFW": "NO",
-    "status": "true",
-    "url": "https://stream04.lat/libre/live1.php?stream=disney7",
-    "type": "CLEARKEY",
-    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
-    "evento": "yes"
-  },
-  {
-    "name": "Barcelona vs Manchester City",
-    "info": "UEFA Champions League - 17:00",
+    "name": "Rayo Vallecano vs Athletic Club",
+    "info": "LaLiga - 16:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -44,8 +33,19 @@
     "evento": "yes"
   },
   {
-    "name": "Manchester United vs RB Leipzig",
-    "info": "UEFA Champions League - 17:00",
+    "name": "Southampton vs Burnley",
+    "info": "Championship - 17:00",
+    "CH-events": "no",
+    "NSFW": "NO",
+    "status": "true",
+    "url": "https://streamxhd1.com/live1.php?stream=disney11",
+    "type": "CLEARKEY",
+    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
+    "evento": "yes"
+  },
+  {
+    "name": "Arsenal vs Real Madrid",
+    "info": "Champions League - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -55,8 +55,8 @@
     "evento": "yes"
   },
   {
-    "name": "Bayern Munich vs Slavia Praga",
-    "info": "UEFA Champions League - 17:00",
+    "name": "Borussia Dortmund vs Inter de Milán",
+    "info": "Champions League - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -66,8 +66,8 @@
     "evento": "yes"
   },
   {
-    "name": "Aston Villa vs PSG",
-    "info": "UEFA Champions League - 17:00",
+    "name": "Liverpool vs Porto",
+    "info": "Champions League - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -77,8 +77,19 @@
     "evento": "yes"
   },
   {
-    "name": "Roma vs Sporting Lisboa",
-    "info": "UEFA Champions League - 17:00",
+    "name": "PSV Eindhoven vs Atlético Madrid",
+    "info": "Champions League - 17:00",
+    "CH-events": "no",
+    "NSFW": "NO",
+    "status": "true",
+    "url": "https://streamxhd1.com/live1.php?stream=disney7",
+    "type": "CLEARKEY",
+    "icono": "https://raw.githubusercontent.com/NovaplayGO/novaimg/main/icons/564.webp",
+    "evento": "yes"
+  },
+  {
+    "name": "LASK vs Fenerbahçe",
+    "info": "Champions League - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -88,8 +99,8 @@
     "evento": "yes"
   },
   {
-    "name": "AEK Atenas vs Galatasaray",
-    "info": "UEFA Champions League - 17:00",
+    "name": "Stuttgart vs Lille",
+    "info": "Champions League - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
@@ -99,8 +110,8 @@
     "evento": "yes"
   },
   {
-    "name": "West Ham vs Middlesbrough",
-    "info": "Championship - 17:00",
+    "name": "Lens vs Bodø/Glimt",
+    "info": "Champions League - 17:00",
     "CH-events": "no",
     "NSFW": "NO",
     "status": "true",
