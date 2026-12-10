@@ -75,9 +75,10 @@ def extract_events():
                             srv_url = srv.get("url", "")
 
                             match_keyword = (
-                                "disney" in srv_name.lower() or "disney" in srv_url.lower() or
+                                "mls" in league_name.lower() or "mls" in raw_title.lower() or
                                 "appletv" in srv_name.lower() or "appletv" in srv_url.lower() or
-                                "apple" in srv_name.lower()
+                                "apple" in srv_name.lower() or "apple" in league_name.lower() or
+                                "mls" in srv_name.lower() or "mls" in srv_url.lower()
                             )
 
                             if match_keyword:
